@@ -1,0 +1,20 @@
+h1 {
+    line-height: 1.5;
+    text-align: center;
+    letter-spacing: 10px;
+    word-spacing: 15px;
+    
+    text-shadow: 2px 2px 5px red;
+    text-shadow: horizontal vertical blur color;
+
+}
+.p1 {
+  
+  font-family: "Cairo", sans-serif;
+  text-overflow: ellipsis;
+
+}
+.p2 {
+    font-family: "Tajawal", sans-serif;
+
+}
